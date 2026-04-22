@@ -57,7 +57,7 @@ Canopy sits as a transparent proxy between your applications and Ollama, trackin
 ### Install and run
 
 ```bash
-git clone https://github.com/sassafras-ai/canopy.git
+git clone https://github.com/SassafrasAI/canopy.git
 cd canopy
 mix deps.get
 SCENIC_LOCAL_TARGET=glfw iex -S mix
@@ -84,10 +84,6 @@ All config lives in `config/`. Key settings:
 
 Override via environment variables: `OLLAMA_URL`, `OLLAMA_PROXY_PORT`.
 
-## Brand
-
-Canopy uses the Sassafras AI design system — deep greens, limestone whites, and gold accents. The palette is defined in `Canopy.Scene.Home` and carries through every element of the HUD.
-
 ## License
 
-MIT
+BSD 3-Clause
